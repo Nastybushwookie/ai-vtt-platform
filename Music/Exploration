@@ -1,0 +1,14 @@
+This is a placeholder folder for exploration music. Add MP3 or WAV files here for background music during dungeon crawling and exploration scenes in your RPG sessions.
+
+Folder naming convention:
+- Combat (intense, high BPM)
+- Exploration (ambient, mysterious)
+- Rest (peaceful, lullabies)
+- Horror (low drones, dissonance)
+- Ambient (general atmosphere)
+
+File requirements:
+- MP3 or WAV format only
+- Background volume limited to 25% max
+- No voice/dialogue tracks (for immersion)
+- Recommended file size: 5-10 MB per track
